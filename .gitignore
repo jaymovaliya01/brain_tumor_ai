@@ -1,0 +1,20 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite
+.DS_Store
+
+# Generated artifacts
+results/*.png
+results/*.txt
+models/*.h5
+static/uploads/
+
+# Derived dataset output folders
+data/processed/
+data/resized/
+data/split/
